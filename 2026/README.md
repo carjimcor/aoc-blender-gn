@@ -10,7 +10,7 @@ Solutions to [Advent of Code 2026](https://adventofcode.com/2026) built with Ble
   <a href="day03"><img src="day03/media/thumbnail.webp" alt="Day 03" width="15%"></a>
   <a href="day04"><img src="day04/media/thumbnail.webp" alt="Day 04" width="15%"></a>
   <a href="day05"><img src="day05/media/thumbnail.webp" alt="Day 05" width="15%"></a>
-  <img src="day06/media/thumbnail.webp" alt="Day 06" width="15%">
+  <a href="day06"><img src="day06/media/thumbnail.webp" alt="Day 06" width="15%"></a>
   <img src="day07/media/thumbnail.webp" alt="Day 07" width="15%">
   <img src="day08/media/thumbnail.webp" alt="Day 08" width="15%">
   <img src="day09/media/thumbnail.webp" alt="Day 09" width="15%">
